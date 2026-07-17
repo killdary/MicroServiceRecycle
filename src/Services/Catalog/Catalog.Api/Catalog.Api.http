@@ -1,6 +1,13 @@
-@Catalog.Api_HostAddress = http://localhost:5021
+@Catalog_Api_HostAddress = https://localhost:5050
 
-GET {{Catalog.Api_HostAddress}}/weatherforecast/
+POST {{Catalog_Api_HostAddress}}/products
+Content-Type: application/json
 Accept: application/json
 
-###
+{
+  "name": "Notebook",
+  "category": ["c1","c2"],
+  "description": "Notebook",
+  "imageFile": "notebook.png",
+  "price": 3500.90
+}
